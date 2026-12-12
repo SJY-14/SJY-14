@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&duration=3500&pause=1800&color=5BA4AB&center=true&vCenter=true&width=520&height=36&lines=Phonon+transport+across+graphene+interfaces.;Python%2C+Fortran%2C+C%2B%2B%2C+Linux." alt="Phonon transport across graphene interfaces. Python, Fortran, C++, Linux.">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&duration=3500&pause=1800&color=5BA4AB&center=true&vCenter=true&width=520&height=36&lines=Phonon+transport+across+graphene+interfaces.;Python%2C+MATLAB%2C+C%2B%2B%2C+Linux." alt="Phonon transport across graphene interfaces. Python, MATLAB, C++, Linux.">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <b>Stack</b>&nbsp;&nbsp; Python &nbsp;·&nbsp; Fortran &nbsp;·&nbsp; C++ &nbsp;·&nbsp; MATLAB &nbsp;·&nbsp; Bash &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Git
+  <b>Stack</b>&nbsp;&nbsp; Python &nbsp;·&nbsp; MATLAB &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Bash &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Git
 </p>
 
 <p align="center">
