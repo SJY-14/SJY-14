@@ -19,7 +19,7 @@
   I study heat transport between graphene layers and in twisted bilayer graphene,<br>
   with Prof. Vasili Perebeinos (University at Buffalo).<br>
   Talks at JUNCTION 2025 (Buffalo) and the JSAP Autumn Meeting 2026.<br>
-  First-author paper in preparation for Physical Review B.
+  First-author journal paper in preparation.
 </p>
 
 <p align="center">
