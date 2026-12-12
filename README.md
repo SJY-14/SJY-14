@@ -32,5 +32,5 @@
 </p>
 
 <p align="center">
-  <a href="https://sjy-14.github.io">sjy-14.github.io</a>
+  <a href="https://junyoung-sa.github.io">junyoung-sa.github.io</a>
 </p>
